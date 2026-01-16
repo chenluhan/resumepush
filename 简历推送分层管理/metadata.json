@@ -1,0 +1,5 @@
+{
+  "name": "简历推送分层管理",
+  "description": "A high-fidelity replica of a resume management interface featuring candidate lists, status filtering, and dark mode UI.",
+  "requestFramePermissions": []
+}
